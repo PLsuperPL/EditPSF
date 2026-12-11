@@ -1,0 +1,8 @@
+.vscode/
+
+*.elf
+*.exe
+
+*.log
+
+note.txt

@@ -9,22 +9,19 @@ int main()
 
     box(stdscr, 0, 0);
 
-    mvprintw(1, 1, "EditPSF");
+    mvprintw(0, 2, " EditPSF ");
 
-    mvprintw(3, 1, "Nowa czcionka (N), Otworz czcionke (O)");
+    mvprintw(1, 1, "Nowa czcionka (N), Otworz czcionke (O)");
 
     refresh();
     int znak = getch();
-    if(znak == 'N')
+    if(znak == 'N' || znak == 'n')
     {
-        cls();
-        mvprintw(3, 1, "Wpisz nazwe czcionki: ");
-        mvprintw(4, 1, "[Enter] - dalej");
-        
+        kreator();
     }
-    else if(znak == 'O')
+    else if(znak == 'O' || znak == 'o')
     {
-        //
+        openator();
     }
     else
     {
